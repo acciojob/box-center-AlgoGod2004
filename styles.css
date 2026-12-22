@@ -4,6 +4,7 @@
 	width:200px;
 	color:purple;
 	border:2px solid black;
+	display:flex;
 	 align-items: center;
   justify-content: center;
 	background-color:lightblue;
@@ -11,6 +12,5 @@
 body{
 display:flex;
 justify-content:center;
-	align-items:center;
 	
 }
