@@ -1,1 +1,16 @@
 /*  your css code here. If applicable */
+.box{
+	height:200px;
+	width:200px;
+	text-align:center;
+	color:purple;
+	border:2px solid black;
+	 align-items: center;
+  justify-content: center;
+	background-color:lightblue;
+}
+body{
+display:flex;
+justify-content:center;
+	
+}
